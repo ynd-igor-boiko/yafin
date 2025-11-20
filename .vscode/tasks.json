@@ -1,0 +1,27 @@
+{
+    // See https://go.microsoft.com/fwlink/?LinkId=733558
+    // for the documentation about the tasks.json format
+    "version": "2.0.0",
+    "tasks": [
+        {
+            "label": "YAFIN: fin_comparer test",
+            "command": "cargo",
+            "args": ["test", "-p","fin_comparer"],
+        },
+        {
+            "label": "YAFIN: fin_converter test",
+            "command": "cargo",
+            "args": ["test", "-p","fin_converter"],
+        },
+        {
+            "label": "YAFIN: tracon test",
+            "command": "cargo",
+            "args": ["test", "-p","tracon"],
+        },
+        {
+            "label": "YAFIN: all tests",
+            "command": "cargo",
+            "args": ["test"],
+        }
+    ]
+}

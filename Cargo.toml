@@ -1,0 +1,3 @@
+[workspace]
+resolver = "3"
+members = ["fin_comparer","fin_converter","tracon"]
