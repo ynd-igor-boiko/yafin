@@ -118,7 +118,7 @@ fn main() -> Result<(), ConverterError> {
     let args = Args::parse();
 
     // get input data buffer
-    let in_traget: Box<dyn Read> = match args.stdin {
+    let in_traget: Box<dyn Read> = match args.stdin { // 👍
         true => {
             let mut buffer = Vec::new();
             stdin().read_to_end(&mut buffer)?;
@@ -133,7 +133,7 @@ fn main() -> Result<(), ConverterError> {
     };
 
     // get output data buffer
-    let out_target: Box<dyn Write> = match args.out {
+    let out_target: Box<dyn Write> = match args.out { // 👍
         Some(out) => Box::new(File::create(&out)?),
         None => Box::new(stdout()),
     };

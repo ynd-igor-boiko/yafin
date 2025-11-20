@@ -11,6 +11,7 @@ use tracon::YPBankTxt;
 #[derive(Parser, Debug)]
 #[command(name = "Transaction comparer")]
 #[command(version = "0.1.0")]
+// had never saw someone using r# string with clap description, clever 👍
 #[command(about = r#"
 Description
 

@@ -37,7 +37,7 @@ pub trait Format {
         Self: Sized;
 }
 
-// macros generate implementation `From` for convert between formats
+// macros generate implementation `From` for convert between formats 👍
 macro_rules! from_formats {
     ( $(($from:ty, $to:ty)),* ) => { $(
             impl From<$from> for $to {

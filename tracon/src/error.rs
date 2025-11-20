@@ -1,5 +1,6 @@
 use std::{array::TryFromSliceError, fmt::Display, io::Error, num::ParseIntError, string::FromUtf8Error};
 
+// #[derive(thiserror::Error)] <- livehack
 #[derive(Debug)]
 pub enum ConverterError {
     // this type used in BIN-format convert
@@ -27,7 +28,7 @@ impl Display for ConverterError {
     }
 }
 
-
+// nice 👍 but read about thiserror and anyhow crates for advalced industry-standard error handling
 // generate implementation `From` for convert error to `ConverterError` enum
 macro_rules! add_error {
     ( $(($from:ty, $to:ident)),* ) => { $(

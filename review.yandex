@@ -1,0 +1,36 @@
+"П" привет! Какое у тебя удивительное имя, энивэй, проверил работу, вот мои коментарии:
+
+- Отлично отражена суть индустрии, особенно использование непонятных названий для библиотек - класс, сразу видно наш человек, большое у тебя будующее) 👍
+- Отличное гитхаб автотестирование 👍
+- отличное использование алиасов для IDE для тестирования, умно 👍
+- великолепная документация!
+
+
+Из замечаний только:
+- У проекта интересное форматирование, невидел такого ранее, своруй как-нибудь из какого-либо популярного проекта rustfmt.toml, иначе растовики не смогут читать твою библиотеку))
+- Все тесты непроходят из-за путей использующих r"tests\files\records_example.txt", я проверяю с облачного линукс компьютера чтобы не запускать код учеников на своём и на линуксе используются пути файлов как r"tests/files/records_example.txt". Тоесть вместо \ используется /. Чтобы автоматически избегать такого используй fs::canonicalize("tests/files\\records_example.txt"), fs::canonicalize сконвертирует путь под текущую систему
+```
+running 15 tests
+test formats::yp_bank_bin::tests::convert ... FAILED
+test formats::yp_bank_bin::tests::export ... FAILED
+test formats::yp_bank_bin::tests::import ... FAILED
+test formats::yp_bank_bin::tests::import_fail_csv ... FAILED
+test formats::yp_bank_bin::tests::import_fail_txt ... FAILED
+test formats::yp_bank_csv::tests::convert ... FAILED
+test formats::yp_bank_csv::tests::export ... FAILED
+test formats::yp_bank_csv::tests::import ... FAILED
+test formats::yp_bank_csv::tests::import_fail_bin ... FAILED
+test formats::yp_bank_csv::tests::import_fail_txt ... FAILED
+test formats::yp_bank_txt::tests::convert ... FAILED
+test formats::yp_bank_txt::tests::export ... FAILED
+test formats::yp_bank_txt::tests::import ... FAILED
+test formats::yp_bank_txt::tests::import_fail_bin ... FAILED
+test formats::yp_bank_txt::tests::import_fail_csv ... FAILED
+```
+
+
+
+Кстати почитай про Apach-2.0 лицензию, она и MIT или сразу обе одновременно очень сильно распространены в экосистеме раста и если хочеш делать пебличные либы то эти лицензии полностью сохраняют твоё авторское право над проектом. 
+
+
+Работа принята, материал усвоен отлично!

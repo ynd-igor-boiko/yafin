@@ -132,7 +132,7 @@ impl Format for YPBankBin {
         for (_, record) in &self.records {
             // calculate full size with recrod (46 is a record size without description)
             let record_size: u32 = 46 + record.desc_len;
-            buf.write_all(&VALID_MAGIC_BYTES)?;
+            buf.write_all(&VALID_MAGIC_BYTES)?; // nice usage of binary headders 👍
             buf.write_all(&record_size.to_be_bytes())?;
             buf.write_all(&record.tx_id.to_be_bytes())?;
             buf.write_all(&record.tx_type.to_u8().to_be_bytes())?;
